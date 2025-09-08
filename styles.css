@@ -1,0 +1,11 @@
+:root{--bg:#0e1114;--panel:#13171b;--text:#e7ecf1;--muted:#9aa7b5;--primary:#77c7b7;--accent:#9aaef7;}
+body{margin:0;font-family:sans-serif;background:var(--bg);color:var(--text);}
+.container{max-width:900px;margin:0 auto;padding:0 20px}
+.site-header{background:rgba(14,17,20,.9);padding:12px 0}
+.nav a{margin:0 8px;color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--text)}
+.cta{background:linear-gradient(135deg,var(--primary),var(--accent));color:#0b0e10;padding:8px 14px;border-radius:8px;text-decoration:none}
+.hero{padding:60px 0}
+h1{font-size:32px}
+.lead{color:var(--muted)}
+footer{padding:20px;text-align:center;color:var(--muted);font-size:14px}
