@@ -1,1 +1,1 @@
-console.log("SoftVibe Landingpage loaded");
+console.log("SoftVibe Landingpage loaded with stable Unsplash links");
