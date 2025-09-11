@@ -2,45 +2,49 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>SoftVibe – Personalisiertes AI-ASMR</title>
-  <meta name="description" content="SoftVibe: Erstelle in Minuten dein personalisiertes, klassisches ASMR – mit deinen Triggern, Stimmen, Visuals, Meditationen und Schlafgeschichten."/>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoftVibe - Personalisierbares ASMR</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#">
-        <img src="assets/logo.svg" alt="SoftVibe Logo" class="logo"/>
-        <span class="brand-text">SoftVibe</span>
-      </a>
-      <nav class="nav">
-        <a href="#features">Features</a>
-        <a href="#preview">Preview</a>
-        <a href="#templates">Vorlagen</a>
-        <a href="#faq">FAQ</a>
-        <a class="cta small" href="#get-started">Jetzt testen</a>
-      </nav>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Personalisierbares, klassisches ASMR</h1>
+      <p>Kombiniere Stimmen, Geräusche, Licht-Trigger & Visuals. Speichere deine Präferenzen.</p>
+      <button onclick="document.getElementById('preview').scrollIntoView({behavior:'smooth'});">
+        Demo starten
+      </button>
     </div>
   </header>
-  <main>
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-left">
-          <h1>Personalisierbares, <span class="highlight">klassisches ASMR</span> – ganz nach deinem Geschmack.</h1>
-          <p class="lead">Kombiniere Stimmen, Geräusche, Licht-Trigger & Visuals. Speichere deine Präferenzen.</p>
-          <div class="hero-cta">
-            <a class="cta" href="#get-started">Kostenlos testen</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p class="tiny muted">© <span id="year"></span> SoftVibe. Alle Rechte vorbehalten.</p>
+
+  <section class="features" id="features">
+    <h2>Features</h2>
+    <div class="cards">
+      <div class="card"><img src="https://source.unsplash.com/400x250/?relax,calm" alt=""><h3>Custom ASMR</h3><p>Erstelle deine eigene ASMR-Erfahrung.</p></div>
+      <div class="card"><img src="https://source.unsplash.com/400x250/?sleep" alt=""><h3>Vorlagen</h3><p>Starte schnell mit vordefinierten Templates.</p></div>
+      <div class="card"><img src="https://source.unsplash.com/400x250/?voice" alt=""><h3>Sprachsteuerung</h3><p>Bediene SoftVibe mit deiner Stimme.</p></div>
+      <div class="card"><img src="https://source.unsplash.com/400x250/?headphones" alt=""><h3>Klassische Trigger</h3><p>Genieße authentische ASMR-Sounds.</p></div>
+      <div class="card"><img src="https://source.unsplash.com/400x250/?meditation" alt=""><h3>Meditation</h3><p>Geführte Meditationen für innere Ruhe.</p></div>
+      <div class="card"><img src="https://source.unsplash.com/400x250/?night" alt=""><h3>Schlafgeschichten</h3><p>Sanfte Geschichten zum Einschlafen.</p></div>
     </div>
+  </section>
+
+  <section class="preview" id="preview">
+    <h2>Preview</h2>
+    <p>Wähle Trigger und höre eine kurze Demo:</p>
+    <div class="trigger-list">
+      <label><input type="checkbox" checked> Flüstern</label>
+      <label><input type="checkbox"> Tapping</label>
+      <label><input type="checkbox"> Handbewegungen</label>
+    </div>
+    <audio controls>
+      <source src="assets/preview.mp3" type="audio/mpeg">
+      Dein Browser unterstützt kein Audio.
+    </audio>
+  </section>
+
+  <footer>
+    <p>© 2025 SoftVibe – Entspannung neu erleben</p>
   </footer>
   <script src="script.js"></script>
 </body>
